@@ -1665,6 +1665,50 @@ body.sodapro-mode .site-footer{display:none;}
   .t92-foot a{color:#7fd8a8;text-decoration:none;border-bottom:1px dotted #4a7f66;}
   .t92-foot a:hover{color:#d8ffe8;}
   @media(max-width:700px){.t92-head{padding:16px 14px;gap:14px;}.t92-head-cn{font-size:23px;letter-spacing:4px;}.t92-pane{padding:20px 14px 24px;}.t92-tab{padding:9px 12px;font-size:13px;}.t92-table th,.t92-table td{padding:8px;font-size:12.5px;}}
+
+/* ===== v18：1992 版与苹果园加宽 ===== */
+  .t92-archivebar{max-width:none;margin:0 18px 14px;padding:0 4px;}
+  .t92-site{max-width:none;margin:0 18px;}
+  .t92-pane{padding:30px 34px 34px;}
+  .aj-wrap{max-width:1280px;padding:0 26px;}
+  @media(max-width:700px){.t92-archivebar{margin:0 10px 12px;}.t92-site{margin:0 10px;}}
+
+  /* ===== v18：隐藏页 · 勺子爱好者论坛（老式 BBS） ===== */
+  html:has(body.sf-mode),body.sf-mode{background:#C9D6E4;}
+  body.sf-mode .site-header,body.sf-mode .site-footer{display:none;}
+  .sf-outer{min-height:100vh;background:#C9D6E4;padding:22px 12px 46px;font-family:"SimSun","宋体","Songti SC",serif;font-size:13px;line-height:1.85;color:#1E2A36;text-align:left;}
+  .sf-win{max-width:980px;margin:0 auto;background:#F4F8FC;border:2px solid #6E8FAE;border-radius:0;box-shadow:3px 3px 0 rgba(40,70,100,.25);}
+  .sf-topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:#1D5A96;color:#fff;padding:9px 14px;border-bottom:2px solid #0F3A66;}
+  .sf-brand{font-size:17px;font-weight:900;letter-spacing:1px;color:#fff;}
+  .sf-brand small{font-family:"Courier New",monospace;font-size:10.5px;font-weight:400;letter-spacing:1.5px;color:#B9D6F2;margin-left:6px;}
+  .sf-nav{font-size:12px;color:#B9D6F2;}
+  .sf-nav a{color:#E6F1FB;text-decoration:none;}
+  .sf-nav a:hover{text-decoration:underline;}
+  .sf-strip{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#E3EDF6;border-bottom:1px solid #AFC6DB;padding:6px 14px;font-size:12px;color:#3A5873;}
+  .sf-thread-head{background:#EEF4FA;border-bottom:1px solid #AFC6DB;padding:12px 16px;}
+  .sf-thread-title{font-size:16px;font-weight:900;color:#123F6E;margin-bottom:3px;}
+  .sf-thread-meta{font-size:12px;color:#5B7892;}
+  .sf-posts{padding:10px 12px 4px;background:#F4F8FC;}
+  .sf-post{display:grid;grid-template-columns:148px minmax(0,1fr);border:1px solid #9DB8D1;margin-bottom:10px;background:#fff;}
+  .sf-user{background:#E7F0F8;border-right:1px solid #9DB8D1;padding:10px 10px 12px;display:flex;flex-direction:column;gap:2px;font-size:12px;color:#42617F;}
+  .sf-name{display:block;font-size:13.5px;color:#1D5A96;margin-bottom:3px;word-break:break-all;}
+  .sf-name.sf-owner{color:#B00020;}
+  .sf-user span{font-size:11.5px;line-height:1.7;color:#4E6E8C;}
+  .sf-body{padding:10px 14px 12px;background:#FCFDFF;}
+  .sf-post-top{display:flex;justify-content:space-between;gap:10px;font-size:11.5px;color:#6C87A0;border-bottom:1px dashed #C5D7E6;padding-bottom:6px;margin-bottom:8px;}
+  .sf-body p{margin:0 0 8px;font-size:13px;line-height:1.9;color:#22313F;}
+  .sf-body p:last-child{margin-bottom:0;}
+  .sf-body strong{color:#0F3A66;}
+  .sf-body a{color:#0B5FA8;text-decoration:underline;}
+  .sf-body a:hover{color:#B00020;}
+  .sf-last{background:#FFFCEB;}
+  .sf-last .sf-body{background:#FFFCEB;}
+  .sf-footer{border-top:1px solid #AFC6DB;background:#E3EDF6;padding:12px 16px 16px;font-size:12px;color:#42617F;line-height:1.95;}
+  .sf-footer a{color:#0B5FA8;text-decoration:underline;}
+  @media(max-width:640px){.sf-post{grid-template-columns:1fr;}.sf-user{flex-direction:row;flex-wrap:wrap;gap:4px 10px;border-right:none;border-bottom:1px solid #9DB8D1;}.sf-name{margin-bottom:0;}}
+
+  /* ===== v18：QQ 联系人新增 银勺 ===== */
+  .qq-ava-ss{background:#6B4E8C;}
 </style>
 </head>
 <body>
@@ -3345,7 +3389,7 @@ body.sodapro-mode .site-footer{display:none;}
                   <li><a class="sp-a" href="#orchard">嘉儿的苹果园（苏打大姐家的小店）</a></li>
                   <li><a class="sp-a" href="#chat">银勺粉丝俱乐部</a></li>
                   <li><a class="sp-a" href="#legacy">银匙餐具官方网站（1988 年版）</a></li>
-                  <li><a class="sp-a" href="#blog">勺子爱好者论坛（已失效）</a></li>
+                  <li><a class="sp-a" href="#spoonfans">勺子爱好者论坛</a></li>
                   <li><a class="sp-a" href="#blog">汤的世界（建设中）</a></li>
                 </ul>
               </div>
@@ -5144,7 +5188,16 @@ body.sodapro-mode .site-footer{display:none;}
           <aside class="qq-side" aria-label="联系人列表">
             <div class="qq-search" aria-hidden="true">搜索联系人 / 群</div>
 
-            <button class="qq-contact is-active" type="button" data-chat="aj">
+            <button class="qq-contact is-active" type="button" data-chat="ss">
+              <span class="qq-ava qq-ava-ss" aria-hidden="true">勺</span>
+              <span class="qq-contact-txt">
+                <b>银勺 Silver Spoon</b>
+                <em>不批。先把你手头那份声明写完。</em>
+              </span>
+              <span class="qq-contact-time">12-17</span>
+            </button>
+
+            <button class="qq-contact" type="button" data-chat="aj">
               <span class="qq-ava qq-ava-aj" aria-hidden="true">A</span>
               <span class="qq-contact-txt">
                 <b>大姐 · 苹果嘉儿</b>
@@ -5174,8 +5227,57 @@ body.sodapro-mode .site-footer{display:none;}
 
           <div class="qq-main">
 
+            <!-- 会话 0：银勺 -->
+            <div class="qq-pane is-open" data-pane="ss">
+              <div class="qq-chat-head">
+                <b>银勺 Silver Spoon</b>
+                <span>银匙科技 · 创始人 / 总经理</span>
+              </div>
+              <div class="qq-log">
+                <div class="qq-time">2001-03-06 09:12</div>
+                <div class="qq-row"><div class="qq-bubble">三月的媒体清单看过了。那家报社的专访，标题里不要出现“测试”两个字，只保留“非常安全”。</div></div>
+                <div class="qq-time">2001-03-06 09:20</div>
+                <div class="qq-row me"><div class="qq-bubble">收到。不过那位记者问到了测试舱的事故记录，我按口径回了“设备例行维护”。要不要再补一份说明？</div></div>
+                <div class="qq-time">2001-03-06 09:22</div>
+                <div class="qq-row"><div class="qq-bubble">不用。你只需要维护企业形象，不需要解释过程。</div></div>
+
+                <div class="qq-time">2001-05-14 08:40</div>
+                <div class="qq-row"><div class="qq-bubble">上周那篇《富集中心探访》里有一句“受访者表情紧张”，删掉。以后受访员工先由你过一遍。</div></div>
+                <div class="qq-time">2001-05-14 09:05</div>
+                <div class="qq-row me"><div class="qq-bubble">那段是记者自己写的，我去沟通一下。另外那位受访员工最近状态不太好，要不要安排心理关怀？</div></div>
+                <div class="qq-time">2001-05-14 09:07</div>
+                <div class="qq-row"><div class="qq-bubble">这是公关的事，不是心理的事。不要多事。</div></div>
+
+                <div class="qq-time">2001-08-21 10:30</div>
+                <div class="qq-row me"><div class="qq-bubble">有家属在门口等了一整天，问什么时候能见到人。我该怎么回答？</div></div>
+                <div class="qq-time">2001-08-21 10:33</div>
+                <div class="qq-row"><div class="qq-bubble">统一回复：员工在封闭项目周期内。不要透露排期，也不要让他们进园区。</div></div>
+                <div class="qq-time">2001-08-21 10:36</div>
+                <div class="qq-row me"><div class="qq-bubble">明白……只是那位家属看起来真的很着急。</div></div>
+                <div class="qq-time">2001-08-21 10:38</div>
+                <div class="qq-row"><div class="qq-bubble">苏打。你是公司的元老，公司的形象就是你的形象。</div></div>
+
+                <div class="qq-time">2001-09-12 21:15</div>
+                <div class="qq-row me"><div class="qq-bubble">银勺，我想请几天年假，回苹果园看看。最近确实有点撑不住了。</div></div>
+                <div class="qq-time">2001-09-12 21:26</div>
+                <div class="qq-row"><div class="qq-bubble">不批。</div></div>
+                <div class="qq-time">2001-09-12 21:26</div>
+                <div class="qq-row"><div class="qq-bubble">现在是关键时期。你是元老员工，公司不能没有你。</div></div>
+                <div class="qq-time">2001-09-12 21:40</div>
+                <div class="qq-row me"><div class="qq-bubble">我只是想回去几天，休假前我会把稿子都交接好。</div></div>
+                <div class="qq-time">2001-09-12 21:44</div>
+                <div class="qq-row"><div class="qq-bubble">稿子交给别人我不放心。年假的事等这一阵过去再说。别让我重复第二遍。</div></div>
+
+                <div class="qq-time">2001-12-17 08:05</div>
+                <div class="qq-row me"><div class="qq-bubble">上次说的年假……</div></div>
+                <div class="qq-time">2001-12-17 08:09</div>
+                <div class="qq-row"><div class="qq-bubble">不批。先把你手头那份声明写完。公司不能没有你。</div></div>
+              </div>
+              <div class="qq-inputbar" aria-hidden="true"><span>输入消息…</span><b>发送</b></div>
+            </div>
+
             <!-- 会话 1：苹果嘉儿 -->
-            <div class="qq-pane is-open" data-pane="aj">
+            <div class="qq-pane" data-pane="aj">
               <div class="qq-chat-head">
                 <b>大姐 · 苹果嘉儿</b>
                 <span>苹果鲁萨 · 甜蜜苹果园</span>
@@ -5537,6 +5639,371 @@ body.sodapro-mode .site-footer{display:none;}
     </script>
   </section>
 
+
+<!-- ===== 视图：隐藏页 · 勺子爱好者论坛（银勺博客收藏进入 · 1988–1992 旧帖存档） ===== -->
+  <section class="view" id="view-spoonfans">
+    <div class="sf-outer">
+      <div class="sf-win">
+        <div class="sf-topbar">
+          <span class="sf-brand">勺子爱好者论坛 <small>SPOON FANS BBS</small></span>
+          <span class="sf-nav"><a href="#spoonfans">论坛首页</a> | <a href="#spoonfans">搜索</a> | <a href="#spoonfans">会员</a> | <a href="#spoonfans">帮助</a></span>
+        </div>
+        <div class="sf-strip">
+          <span>勺子爱好者论坛 » 综合讨论区 » 银匙餐具厂自荐帖（1988–1992 旧帖存档）</span>
+          <span>在线：12 人 &nbsp;|&nbsp; 今日发帖：0</span>
+        </div>
+
+        <div class="sf-thread-head">
+          <div class="sf-thread-title">【自荐】银匙餐具厂 · 银勺厂长自荐帖（好勺子，银匙造！）</div>
+          <div class="sf-thread-meta">主题发起：银勺（银匙餐具厂） &nbsp;|&nbsp; 回复：23 &nbsp;|&nbsp; 查看：4,425 &nbsp;|&nbsp; 最后发表：1992-11-30</div>
+        </div>
+
+        <div class="sf-posts">
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name sf-owner">银勺</b>
+              <span>银匙餐具厂 · 厂长</span>
+              <span>等级：新手上路</span>
+              <span>帖数：8</span>
+              <span>注册：1988-06-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1988-06-03 10:24</span><span>楼主</span></div>
+              <p>各位勺子同好，大家好呀～(*^▽^*)ノ 小女子的<strong>银匙餐具厂</strong>今天正式开张啦！</p>
+              <p>银勺、银叉、银刀、汤匙，样样都有，手工打磨，<strong>滴水不漏</strong>！欢迎各位来小厂看看，也欢迎加盟哦～</p>
+              <p>我们的老网站在这里 → <a href="#legacy">银匙餐具官方网站（1988 年版）</a>，图片都在上面，留言我会看的！</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name">汤勺大魔王</b>
+              <span>等级：新手上路</span>
+              <span>帖数：37</span>
+              <span>注册：1988-05-11</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1988-06-05 18:02</span><span>2 楼</span></div>
+              <p>厂长居然是位小马？看图片勺子还挺亮的，就是不知道邮费贵不贵。</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name sf-owner">银勺</b>
+              <span>银匙餐具厂 · 厂长</span>
+              <span>等级：新手上路</span>
+              <span>帖数：8</span>
+              <span>注册：1988-06-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1988-06-08 09:15</span><span>3 楼</span></div>
+              <p>谢谢大魔王捧场！(｡・ω・｡)ﾉ 咱们小本生意，邮费不高～现在加盟还免首年管理费哦！</p>
+              <p>各位走过路过不要错过，银匙餐具，滴水不漏！(*≧▽≦)</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name">爱喝汤的小马</b>
+              <span>等级：初级会员</span>
+              <span>帖数：128</span>
+              <span>注册：1988-01-20</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1988-09-12 20:47</span><span>4 楼</span></div>
+              <p>在厂长这儿买了把银汤匙，挺亮的，喝汤确实不漏。回头再买把银叉。</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name sf-owner">银勺</b>
+              <span>银匙餐具厂 · 厂长</span>
+              <span>等级：新手上路</span>
+              <span>帖数：8</span>
+              <span>注册：1988-06-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1988-09-14 08:30</span><span>5 楼</span></div>
+              <p>哇～谢谢亲的好评！(*^▽^*) 银匙餐具，滴水不漏！记得推荐给身边的朋友呀～</p>
+              <p>厂里新到的<strong>银餐刀</strong>也好好看，欢迎来老网站看图片！(o^^o)</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name">不锈钢爱好者</b>
+              <span>等级：初级会员</span>
+              <span>帖数：64</span>
+              <span>注册：1987-11-02</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1988-12-01 14:22</span><span>6 楼</span></div>
+              <p>请问有没有礼盒装？过年送亲戚用。</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name sf-owner">银勺</b>
+              <span>银匙餐具厂 · 厂长</span>
+              <span>等级：新手上路</span>
+              <span>帖数：8</span>
+              <span>注册：1988-06-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1988-12-02 09:08</span><span>7 楼</span></div>
+              <p>有的有的！(^o^)ノ <strong>高档礼盒套装</strong>，￥88.00/盒，送人很体面的～</p>
+              <p>欢迎来信订购，也可以去 <a href="#legacy">银匙餐具官方网站</a> 看图片哦！</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name">厨房新手</b>
+              <span>等级：新手上路</span>
+              <span>帖数：19</span>
+              <span>注册：1989-03-30</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1989-04-18 21:10</span><span>8 楼</span></div>
+              <p>咖啡搅拌勺还有吗？上次看的时候已经卖完了。</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name sf-owner">银勺</b>
+              <span>银匙餐具厂 · 厂长</span>
+              <span>等级：新手上路</span>
+              <span>帖数：8</span>
+              <span>注册：1988-06-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1989-04-19 08:42</span><span>9 楼</span></div>
+              <p>补货啦～(ノ^▽^)ノ 咖啡搅拌勺 ￥3.50/把，欢迎选购！</p>
+              <p>顺便说一句：诚招全国加盟商，加盟热线 555-019-1425，找苏打先生就行～(*^▽^*)</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name">小马镇吃货</b>
+              <span>等级：中级会员</span>
+              <span>帖数：233</span>
+              <span>注册：1988-02-14</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1989-10-05 19:36</span><span>10 楼</span></div>
+              <p>那个……儿童餐具套装适合多大的孩子用呀？想给家里的小家伙买一套。</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name sf-owner">银勺</b>
+              <span>银匙餐具厂 · 厂长</span>
+              <span>等级：新手上路</span>
+              <span>帖数：8</span>
+              <span>注册：1988-06-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1989-10-06 09:20</span><span>11 楼</span></div>
+              <p>3 岁以上都可以哦～(◕‿◕) ￥18.00/套，送小朋友正合适！银匙餐具厂，全家都放心～</p>
+              <p>喜欢的话记得常来 <a href="#legacy">老网站</a> 玩呀！</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name">金勺子</b>
+              <span>等级：初级会员</span>
+              <span>帖数：88</span>
+              <span>注册：1989-06-01</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1990-03-22 15:05</span><span>12 楼</span></div>
+              <p>听说厂长最近在搞什么“会漏汤的勺子”？勺子漏汤还叫勺子吗？</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name sf-owner">银勺</b>
+              <span>银匙餐具厂 · 厂长</span>
+              <span>等级：新手上路</span>
+              <span>帖数：8</span>
+              <span>注册：1988-06-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1990-04-02 10:17</span><span>13 楼</span></div>
+              <p>是的新产品在试制中（´・_・`）请期待。普通餐具照常营业，欢迎加盟。加盟热线 555-019-1425。</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name">铁勺骑士</b>
+              <span>等级：新手上路</span>
+              <span>帖数：42</span>
+              <span>注册：1990-01-09</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1990-08-30 22:41</span><span>14 楼</span></div>
+              <p>最近怎么没见厂长在论坛说话了？广告都少了，怪不习惯的。</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name sf-owner">银勺</b>
+              <span>银匙餐具厂 · 厂长</span>
+              <span>等级：新手上路</span>
+              <span>帖数：8</span>
+              <span>注册：1988-06-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1990-12-15 11:02</span><span>15 楼</span></div>
+              <p>银匙餐具厂年终回馈：银勺 ￥8.80/把，银餐叉 ￥8.80/把，银餐刀 ￥12.00/把。诚招全国加盟商，投资小、回报快，总部直供，统一售价。</p>
+              <p>详情见官方网站 <a href="#legacy">银匙餐具官方网站（1988 年版）</a>。</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name">食堂大妈</b>
+              <span>等级：初级会员</span>
+              <span>帖数：57</span>
+              <span>注册：1990-09-02</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1991-05-09 12:33</span><span>16 楼</span></div>
+              <p>单位食堂在你们厂订了一批勺子，质量还可以。请问发票能开吗？</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name sf-owner">银勺</b>
+              <span>银匙餐具厂 · 厂长</span>
+              <span>等级：新手上路</span>
+              <span>帖数：8</span>
+              <span>注册：1988-06-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1991-05-10 09:00</span><span>17 楼</span></div>
+              <p>不开发票。批量采购请致电 555-019-1425。加盟咨询联系苏打先生。</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name">勺子收藏家</b>
+              <span>等级：中级会员</span>
+              <span>帖数：301</span>
+              <span>注册：1988-03-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1991-11-08 17:50</span><span>18 楼</span></div>
+              <p>官网更新了？我看到最后更新时间写着今天。</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name sf-owner">银勺</b>
+              <span>银匙餐具厂 · 厂长</span>
+              <span>等级：新手上路</span>
+              <span>帖数：8</span>
+              <span>注册：1988-06-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1991-11-09 08:15</span><span>19 楼</span></div>
+              <p>银匙餐具官方网站已更新。产品图册请来电索取。加盟热线 555-019-1425（Apple Soda 先生）。</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name">甜品控</b>
+              <span>等级：新手上路</span>
+              <span>帖数：23</span>
+              <span>注册：1991-08-19</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1992-01-20 13:18</span><span>20 楼</span></div>
+              <p>好像很久没见你们家出新品了，还是那几样？</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name sf-owner">银勺</b>
+              <span>银匙餐具厂 · 厂长</span>
+              <span>等级：新手上路</span>
+              <span>帖数：8</span>
+              <span>注册：1988-06-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1992-03-05 09:40</span><span>21 楼</span></div>
+              <p>银匙餐具厂诚招加盟。银勺、银叉、银刀、汤匙，款式齐全。加盟热线 555-019-1425。</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name">路过的独角兽</b>
+              <span>等级：新手上路</span>
+              <span>帖数：11</span>
+              <span>注册：1992-02-02</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1992-06-18 16:27</span><span>22 楼</span></div>
+              <p>厂长，你们还卖勺子吗？怎么听说厂子改行了？</p>
+            </div>
+          </div>
+
+          <div class="sf-post">
+            <div class="sf-user">
+              <b class="sf-name sf-owner">银勺</b>
+              <span>银匙餐具厂 · 厂长</span>
+              <span>等级：新手上路</span>
+              <span>帖数：8</span>
+              <span>注册：1988-06-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1992-06-20 10:05</span><span>23 楼</span></div>
+              <p>业务调整。详情请咨询 555-019-1425。不再回复本类问题。</p>
+            </div>
+          </div>
+
+          <div class="sf-post sf-last">
+            <div class="sf-user">
+              <b class="sf-name sf-owner">银勺</b>
+              <span>银匙餐具厂 · 厂长</span>
+              <span>等级：新手上路</span>
+              <span>帖数：8</span>
+              <span>注册：1988-06-03</span>
+            </div>
+            <div class="sf-body">
+              <div class="sf-post-top"><span>发表于 1992-11-30 09:00</span><span>24 楼</span></div>
+              <p>银匙餐具厂加盟招商中。最后一批库存，售完即止。银勺 ￥8.80/把，银餐叉 ￥8.80/把，银餐刀 ￥12.00/把，高档礼盒 ￥88.00/盒。</p>
+              <p>银匙餐具官方网站：<a href="#legacy">点击进入</a>。加盟热线 555-019-1425。此后本厂不再在本帖回复。</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="sf-footer">
+          <div>勺子爱好者论坛 · SPOON FANS BBS &nbsp;|&nbsp; 本页为 1988–1992 年旧帖存档，数据由旧版公告板迁移 &nbsp;|&nbsp; 联系网管</div>
+          <div><a href="#blog">← 返回银勺的个人主页</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   </main>
 
 <!-- ===== 页脚 ===== -->
@@ -5622,7 +6089,8 @@ var ROUTES = {
   "gregor-record":{ title: "读书笔记 · 第 47 页（未校对草稿）" },
   "silver-pro":{ title: "银勺 Silver Spoon · 把一切献给科学" },
   "soda-mail":{ title: "soda.personal@mailbox.example · 私人邮箱" },
-  "tech1992":{ title: "银匙科技 · 1992 年版老网站存档" }
+  "tech1992":{ title: "银匙科技 · 1992 年版老网站存档" },
+  "spoonfans":{ title: "勺子爱好者论坛 · 银匙餐具厂自荐帖（1988–1992 存档）" }
 };
 
 function currentRoute() {
@@ -5654,6 +6122,7 @@ function renderRoute() {
   document.body.classList.toggle("silverpro-mode", route === "silver-pro");
   document.body.classList.toggle("sodamail-mode", route === "soda-mail");
   document.body.classList.toggle("t92-mode", route === "tech1992");
+  document.body.classList.toggle("sf-mode", route === "spoonfans");
   closeLightbox();
   window.scrollTo(0, 0);
 }
